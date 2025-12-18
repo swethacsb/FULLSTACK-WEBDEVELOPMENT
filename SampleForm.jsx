@@ -2,10 +2,10 @@ import React from "react";
 
 export default function StudentRegistration() {
 
-  function handleSubmit(e) {
-    e.preventDefault();
-    alert("Registered Successfully!");
-  };
+function handleSubmit(e) {
+  e.preventDefault();
+  alert("Registered Successfully!");
+};
 
   return <>
     <div>
@@ -29,16 +29,6 @@ export default function StudentRegistration() {
           margin: 8px 0;
           border: 1px solid #999;
           border-radius: 5px;
-        }
-        .checkbox-row {
-          display: flex;
-          align-items: center;
-          margin-top: 10px;
-          font-size: 14px;
-        }
-        .checkbox-row input {
-          width: auto;
-          margin-right: 10px;
         }
         .btn-submit {
           width: 100%;
@@ -78,12 +68,6 @@ export default function StudentRegistration() {
           style={{ fontSize: "14px" }}
           required
         />
-
-        {/* Added Checkbox */}
-        <div className="checkbox-row">
-          <input type="checkbox" name="agree" required />
-          <label>I agree to the terms</label>
-        </div>
 
         <button type="submit" className="btn-submit">
           Submit
